@@ -1,0 +1,134 @@
+.creator-view {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f5ebe0 0%, #e8d5c4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.creator-container {
+  max-width: 800px;
+  width: 100%;
+}
+
+.creator-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #5a5a5a;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.creator-card {
+  background: white;
+  border-radius: 15px;
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.creator-section {
+  margin-bottom: 35px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #f5ebe0;
+}
+
+.creator-section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.creator-section h2 {
+  color: #c9a882;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.course-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #5a5a5a;
+  margin: 10px 0;
+}
+
+.semester {
+  font-size: 1.2rem;
+  color: #7a7a7a;
+  margin: 5px 0;
+}
+
+.creator-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.creator-person {
+  padding: 15px;
+  background: #f5ebe0;
+  border-radius: 8px;
+  border-left: 4px solid #c9a882;
+}
+
+.creator-person .name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #5a5a5a;
+  margin: 0 0 8px 0;
+}
+
+.creator-person .email {
+  font-size: 1.1rem;
+  color: #c9a882;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.creator-person .email:hover {
+  color: #a8875d;
+  text-decoration: underline;
+}
+
+.project-desc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #5a5a5a;
+  margin: 0;
+}
+
+.creator-date {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #7a7a7a;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .creator-title {
+    font-size: 2rem;
+  }
+
+  .creator-card {
+    padding: 30px 20px;
+  }
+
+  .creator-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .course-name {
+    font-size: 1.2rem;
+  }
+
+  .creator-person .name {
+    font-size: 1.1rem;
+  }
+
+  .creator-person .email {
+    font-size: 1rem;
+  }
+}
