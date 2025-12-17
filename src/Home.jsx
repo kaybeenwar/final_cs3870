@@ -26,7 +26,7 @@ function Home() {
     
     try {
       // Send appointment data to backend
-      const response = await fetch('http://localhost:8081/appointments', {
+      const response = await fetch('https://final-cs3870-backend.onrender.com/appointments', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
